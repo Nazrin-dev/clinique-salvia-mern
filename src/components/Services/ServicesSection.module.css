@@ -1,0 +1,57 @@
+.serviceBox {
+  cursor: pointer;
+  width: 100%;
+  background-color: white;
+  border-radius: 50px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 2rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 450px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;    
+}
+
+.serviceBox:hover {
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  transform: scale(1.05);
+}
+
+
+.iconGlow {
+  position: relative;
+  background-color: #6483da; 
+  color: white;
+  width: 4rem;  
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+
+.iconGlow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,0.8), rgba(0,0,0,0.2));
+  transform: scaleX(0);
+  transform-origin: left;
+  border-radius: inherit;
+  transition: transform 0.4s ease;
+  z-index: 1;
+}
+
+.serviceBox:hover .iconGlow::before {
+  transform: scaleX(1);
+}
+
+.iconGlow svg {
+  position: relative;
+  z-index: 2;
+  font-size: 1.25rem;
+  pointer-events: none;
+}

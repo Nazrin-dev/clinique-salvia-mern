@@ -1,0 +1,25 @@
+.aboutGlow {
+  position: relative;
+  background-color: #6483da;
+  color: white;
+  width: 4rem; 
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+
+.aboutGlow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,0.8), rgba(0,0,0,0.2));
+  transform: scaleX(0);
+  transform-origin: left;
+  border-radius: inherit;
+  transition: transform 0.4s ease;
+  z-index: 1;
+}
